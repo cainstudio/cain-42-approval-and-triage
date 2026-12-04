@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.omega_publication_seals.subset.v1",
+ "meaning": "The OMEGA seal recorded for each bundle in this repository, copied from the public seal index. A seal certifies that CAIN-42 re-ran the bundle's own verifier and the IP guard at sealed_at; it is not proof the claim is true.",
+ "seals": {
+  "vwt-value-weight-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/vwt-value-weight-2026-11-29/",
+   "decision_id": "fd_c9f0ab54d2f440b491d35cff",
+   "ip_flagged": 0,
+   "merkle_root": "e0627d85e6ac9ed0e6663cc53eef956b69df93a78faecec1e2b48f3b42533443",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000836",
+   "seal_number": 836,
+   "sealed_at": "2026-11-28T22:19:37Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  },
+  "trg-triage-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/trg-triage-2026-11-29/",
+   "decision_id": "fd_33ddac2d5b264c298e11bdaf",
+   "ip_flagged": 0,
+   "merkle_root": "3be0f673d51f81bcd2df978494e4b7f025cc3b3d565a8456e0da244771fe73d8",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000866",
+   "seal_number": 866,
+   "sealed_at": "2026-11-28T23:32:04Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry rebuilt from the signed seal file)"
+  },
+  "sap-standing-approval-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/sap-standing-approval-2026-11-29/",
+   "decision_id": "fd_bef7e6e3f1ea4d0ebd9d5c4b",
+   "ip_flagged": 0,
+   "merkle_root": "c5605825e381ffb86e57408a289daabbe4e239bc627fe6e2910c8d4c2caf254b",
+   "seal_label": "OMEGA-000000849",
+   "seal_number": 849,
+   "sealed_at": "2026-11-28T22:42:22Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_sap_offline.py: exit 0 \u00b7 333/333 checks passed"
+  },
+  "rhv-review-value-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/rhv-review-value-2026-11-29/",
+   "decision_id": "fd_84a3bb9ba7e343629b3b3380",
+   "ip_flagged": 0,
+   "merkle_root": "4f9b3d4f7c403b52825a990884a9e166f3667caa9bf7d6636c739c3dcda50836",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000853",
+   "seal_number": 853,
+   "sealed_at": "2026-11-28T22:55:50Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  },
+  "pcg-proxy-constraint-2026-11-28": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/pcg-proxy-constraint-2026-11-28/",
+   "decision_id": "fd_967125cc48e0417ca0a9a3ee",
+   "ip_flagged": 0,
+   "merkle_root": "28483b82a5b6d9e900b0c55c215985365b71f9c2c4adb8d011e953de377774ed",
+   "seal_label": "OMEGA-000000830",
+   "seal_number": 830,
+   "sealed_at": "2026-11-28T21:53:51Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_pcg_offline.py: exit 0 \u00b7 367/367 checks passed"
+  }
+ }
+}
