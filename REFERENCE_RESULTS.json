@@ -1,0 +1,78 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 5,
+  "PASS": 5,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 5,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "pcg-proxy-constraint-2026-11-28",
+   "seal": "OMEGA-000000830",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_pcg_offline.py",
+   "tail": "367/367 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.79
+  },
+  {
+   "bundle": "rhv-review-value-2026-11-29",
+   "seal": "OMEGA-000000853",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_rhv_offline.py",
+   "tail": "521/521 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.87
+  },
+  {
+   "bundle": "sap-standing-approval-2026-11-29",
+   "seal": "OMEGA-000000849",
+   "listing": "MANIFEST.json",
+   "files_verified": 14,
+   "verifier": "verify_sap_offline.py",
+   "tail": "333/333 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.53
+  },
+  {
+   "bundle": "trg-triage-2026-11-29",
+   "seal": "OMEGA-000000866",
+   "listing": "MANIFEST.json",
+   "files_verified": 14,
+   "verifier": "verify_trg_offline.py",
+   "tail": "241/241 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.47
+  },
+  {
+   "bundle": "vwt-value-weight-2026-11-29",
+   "seal": "OMEGA-000000836",
+   "listing": "MANIFEST.json",
+   "files_verified": 15,
+   "verifier": "verify_vwt_offline.py",
+   "tail": "413/413 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 1.0
+  }
+ ]
+}
